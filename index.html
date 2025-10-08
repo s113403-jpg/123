@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2D Fighting Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>2D Fighting Game</h1>
+    <div class="game-container">
+        <!-- Player 1 Health -->
+        <div class="player-health">
+            <span>Player 1</span>
+            <div class="health-bar-background">
+                <div id="player1Health" class="health-bar"></div>
+            </div>
+        </div>
+        <!-- Timer -->
+        <div id="timer">60</div>
+        <!-- Player 2 Health -->
+        <div class="player-health">
+            <span>Player 2</span>
+            <div class="health-bar-background">
+                <div id="player2Health" class="health-bar"></div>
+            </div>
+        </div>
+    </div>
+    <canvas></canvas>
+    <div id="gameOverMessage" class="game-over-message"></div>
+    <script src="script.js"></script>
+</body>
+</html>
